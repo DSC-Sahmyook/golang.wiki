@@ -1,6 +1,6 @@
 :sparkles:이번 스터디 자료 : http://bitly.kr/kX6pOhD0
 
-:sparkles:다음 스터디 목표 : Golang에 대해서 공부하기!
+:sparkles:다음 스터디 목표 : Golang공부하기!
 
 :sparkles:다음 스터디 일정 : 4월 14일
 
