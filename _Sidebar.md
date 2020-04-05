@@ -4,4 +4,3 @@
 * [Week2. Golang 공부하기!](https://github.com/DSC-Sahmyook/golang/wiki/Week2.-Golang-%EA%B3%B5%EB%B6%80%ED%95%98%EA%B8%B0!(Go-REST-API-%EC%8A%A4%ED%84%B0%EB%94%94))
   * [배성현](https://github.com/DSC-Sahmyook/golang/wiki/Week2.-Golang-%EA%B3%B5%EB%B6%80%ED%95%98%EA%B8%B0!_%EB%B0%B0%EC%84%B1%ED%98%84(Go-REST-API-%EC%8A%A4%ED%84%B0%EB%94%94))
   * [박종완](https://github.com/DSC-Sahmyook/golang/wiki/Week2.-Golang-%EA%B3%B5%EB%B6%80%ED%95%98%EA%B8%B0!_%EB%B0%95%EC%A2%85%EC%99%84(Go-REST-API-%EC%8A%A4%ED%84%B0%EB%94%94))
-  * [이현석](https://www.naver.com)
