@@ -1,8 +1,9 @@
 :sparkles:이번 스터디 자료 : http://bitly.kr/kX6pOhD0
 
+:sparkles:다음 스터디 목표 : Golang에 대해서 공부하기!
+
 :sparkles:다음 스터디 일정 : 4월 14일
 
-:sparkles:다음 스터디 목표 : Golang에 대해서 공부하기!
 1. 도커 설치하기(https://hub.docker.com/?overlay=onboarding)
    - 도커를 설치하기 위해서는 OS버젼이 윈도우 프로 이상(에듀케이션 포함)이어야 합니다. (Mac은 모든 버젼 설치 가능)
    - http://bitly.kr/x8s7kfMp
