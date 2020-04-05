@@ -1,5 +1,3 @@
-Go REST API 스터디
-
 :sparkles:사용 기술 스택 : Go언어, 도커사용, 웹프레임 워크 Gin사용
 
 :sparkles:목적
